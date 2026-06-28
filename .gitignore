@@ -1,0 +1,8 @@
+bin/
+obj/
+TestResults/
+allure-results/
+*.trx
+*.log
+*.feature.cs
+.DS_Store
